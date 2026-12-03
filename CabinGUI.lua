@@ -1,15 +1,16 @@
 
 -- BGSI CABIN HUB
--- Standalone GUI prototype. No game automation.
+-- Standalone GUI prototype only.
+-- Does not teleport or automate BGSI.
 
 local Players = game:GetService("Players")
 local player = Players.LocalPlayer
+
 local gui = Instance.new("ScreenGui")
 gui.Name = "CabinHub"
 gui.ResetOnSpawn = false
 
 local main = Instance.new("Frame")
-main.Name = "Main"
 main.Size = UDim2.fromOffset(280, 250)
 main.Position = UDim2.new(0.5, -140, 0.5, -125)
 main.BackgroundColor3 = Color3.fromRGB(22, 25, 36)
@@ -36,8 +37,9 @@ status.BackgroundTransparency = 1
 status.Text = "Status: STOPPED"
 status.TextColor3 = Color3.fromRGB(255, 100, 100)
 status.TextSize = 14
-status.Font = Enum.Font.Gotham
 status.Parent = main
+
+local delay = 2
 
 local delayLabel = Instance.new("TextLabel")
 delayLabel.Size = UDim2.new(1, -20, 0, 25)
@@ -47,8 +49,6 @@ delayLabel.Text = "Delay: 2 seconds"
 delayLabel.TextColor3 = Color3.new(1, 1, 1)
 delayLabel.TextSize = 14
 delayLabel.Parent = main
-
-local delay = 2
 
 local minus = Instance.new("TextButton")
 minus.Size = UDim2.fromOffset(45, 30)
