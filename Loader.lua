@@ -1,7 +1,7 @@
 -- BGSI CABIN HUB LOADER
 -- Replace with your actual GitHub Raw URL
 
-local URL = "YOUR_GITHUB_RAW_URL"
+local URL = "https://raw.githubusercontent.com/woods12345/BGSI-Cabin-Hub/main/CabinGUI.lua"
 
 local success, result = pcall(function()
     return game:HttpGet(URL)
